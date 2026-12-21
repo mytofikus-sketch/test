@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корпоративный английский | English School</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #0d6efd;
+        }
+
+        .navbar a {
+            color: white !important;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Шапка (такая же) -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="task8-index.html">English School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="task8-index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-beginners.html">Для начинающих</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-exam.html">ЕГЭ/ОГЭ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-business.html">Бизнес</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Заголовок H1 (ОДИН) -->
+    <div class="container mt-5">
+        <h1>Корпоративный английский для бизнеса</h1>
+        <p class="lead">Язык, который работает на ваш бизнес</p>
+    </div>
+
+    <!-- Контент (Текст и картинка) -->
+    <div class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <img src="img/business.jpg" class="img-fluid rounded" alt="Бизнес-английский">
+            </div>
+            <div class="col-md-6">
+                <h3>Что вас ждет на курсе?</h3>
+                <p>Программа ориентирована на сотрудников компаний и руководителей. Вы освоите деловую переписку,
+                    телефонные переговоры, проведение презентаций и участие в международных встречах. Курс включает
+                    практику с носителем языка, разбор кейсов из реальной бизнес-среды и подготовку к переговорам с
+                    зарубежными партнерами. Занятия проводятся в офисе или онлайн в удобное для команды время.</p>
+                <ul>
+                    <li>Длительность: 6 месяцев (2 раза в неделю).</li>
+                    <li>Группы до 8 человек.</li>
+                    <li>Стоимость: 15 000 руб. в месяц (корпоративная скидка).</li>
+                </ul>
+                <!-- Кнопка, открывающая модальное окно -->
+                <button type="button" class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalForm">
+                    Записаться на пробный урок
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно (ПОП-АП) -->
+    <div class="modal fade" id="modalForm" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Запись на бесплатный урок</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Ваше имя</label>
+                            <input type="text" class="form-control" id="name" placeholder="Введите имя" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Введите email">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary">Отправить заявку</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2026 English School. Все права защищены.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

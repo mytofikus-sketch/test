@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа английского языка</title>
+    <!-- Подключение Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #0d6efd;
+        }
+
+        .navbar a {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .card {
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .teacher-photo {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 1. Шапка с навигацией -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="task8-index.html">English School</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="task8-index.html">Главная</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-beginners.html">Для начинающих</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-exam.html">ЕГЭ/ОГЭ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="task8-business.html">Бизнес</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Главный заголовок H1 (ОДИН на странице!) -->
+    <div class="container text-center mt-5 mb-4">
+        <h1>Школа английского языка "English School"</h1>
+        <p class="lead">Учим говорить свободно с 2010 года</p>
+    </div>
+
+    <!-- 3. Карусель (ускоренная, с кнопками на слайдах) -->
+    <div id="mainCarousel" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="2500">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/slide1.jpg" class="d-block w-100" alt="Урок 1">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Современные классы</h5>
+                    <p>Уютная атмосфера для обучения</p>
+                    <button type="button" class="btn btn-warning btn-sm" data-bs-toggle="modal"
+                        data-bs-target="#modalForm">
+                        Записаться
+                    </button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/slide2.jpg" class="d-block w-100" alt="Урок 2">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Опытные преподаватели</h5>
+                    <p>Носители языка и сертифицированные специалисты</p>
+                    <button type="button" class="btn btn-warning btn-sm" data-bs-toggle="modal"
+                        data-bs-target="#modalForm">
+                        Записаться
+                    </button>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/slide3.jpg" class="d-block w-100" alt="Урок 3">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                    <h5>Разговорные клубы</h5>
+                    <p>Практика языка каждый день</p>
+                    <button type="button" class="btn btn-warning btn-sm" data-bs-toggle="modal"
+                        data-bs-target="#modalForm">
+                        Записаться
+                    </button>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- 4. Карточки курсов -->
+    <div class="container mb-5">
+        <h2 class="text-center mb-4">Наши курсы</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="img/teacher1.jpg" class="card-img-top" alt="Для начинающих">
+                    <div class="card-body">
+                        <h5 class="card-title">Для начинающих</h5>
+                        <p class="card-text">Изучим алфавит, базовую грамматику и научимся строить простые диалоги.</p>
+                        <a href="task8-beginners.html" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="img/teacher2.jpg" class="card-img-top" alt="ЕГЭ/ОГЭ">
+                    <div class="card-body">
+                        <h5 class="card-title">Подготовка к ЕГЭ/ОГЭ</h5>
+                        <p class="card-text">Интенсивная подготовка к экзаменам с разбором реальных заданий.</p>
+                        <a href="task8-exam.html" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="img/teacher3.jpg" class="card-img-top" alt="Бизнес-английский">
+                    <div class="card-body">
+                        <h5 class="card-title">Корпоративный английский</h5>
+                        <p class="card-text">Деловая переписка, переговоры и презентации на английском.</p>
+                        <a href="task8-business.html" class="btn btn-primary">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Блок преподавателей -->
+    <div class="container mb-5">
+        <h2 class="text-center mb-4">Наши преподаватели</h2>
+        <div class="row g-4">
+            <div class="col-md-4 text-center">
+                <img src="img/teach1.jpg" class="rounded-circle mb-3 teacher-photo" alt="Преподаватель 1">
+                <h5>Анна Иванова</h5>
+                <p class="text-muted">Сертификат CELTA, стаж 8 лет</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="img/teach2.jpg" class="rounded-circle mb-3 teacher-photo" alt="Преподаватель 2">
+                <h5>Дмитрий Петров</h5>
+                <p class="text-muted">Носитель языка, стаж 5 лет</p>
+            </div>
+            <div class="col-md-4 text-center">
+                <img src="img/teach3.jpg" class="rounded-circle mb-3 teacher-photo" alt="Преподаватель 3">
+                <h5>Елена Смирнова</h5>
+                <p class="text-muted">Эксперт ЕГЭ, стаж 10 лет</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. Блок преимуществ -->
+    <div class="container mb-5">
+        <h2 class="text-center mb-4">Наши преимущества</h2>
+        <div class="row text-center">
+            <div class="col-md-4">
+                <h4>🎯</h4>
+                <h5>Индивидуальный подход</h5>
+                <p>Персональный план для каждого ученика</p>
+            </div>
+            <div class="col-md-4">
+                <h4>🗣️</h4>
+                <h5>Разговорная практика</h5>
+                <p>Клубы и общение с носителями</p>
+            </div>
+            <div class="col-md-4">
+                <h4>📈</h4>
+                <h5>Гарантия результата</h5>
+                <p>Заговорите через месяц</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 7. Текст на страницу + кнопка поп-апа -->
+    <div class="container mb-5">
+        <h3>Почему выбирают нас?</h3>
+        <p>Наша школа предлагает уникальную методику, которая позволяет заговорить на английском уже через месяц. Мы
+            используем современные интерактивные платформы, а наши преподаватели проходят строгий отбор. Каждый студент
+            получает персональный план развития и доступ к разговорным клубам.</p>
+        <button type="button" class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#modalForm">
+            Записаться на бесплатный урок
+        </button>
+    </div>
+
+    <!-- 8. Отзывы -->
+    <div class="container mb-5">
+        <h2 class="text-center mb-4">Отзывы наших студентов</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <p>«Занималась 3 месяца — начала свободно говорить. Очень довольна!»</p>
+                    <footer class="blockquote-footer">Мария, 24 года</footer>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <p>«Сдал ЕГЭ на 92 балла. Спасибо преподавателям!»</p>
+                    <footer class="blockquote-footer">Иван, 18 лет</footer>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 p-3">
+                    <p>«Корпоративный курс помог вести переговоры с зарубежными партнёрами»</p>
+                    <footer class="blockquote-footer">ООО «Вектор»</footer>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 9. Модальное окно (ПОП-АП) -->
+    <div class="modal fade" id="modalForm" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Запись на бесплатный урок</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Ваше имя</label>
+                            <input type="text" class="form-control" id="name" placeholder="Введите имя" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" placeholder="Введите email">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary">Отправить заявку</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Футер -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2026 English School. Все права защищены.</p>
+    </footer>
+
+    <!-- Скрипт Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
